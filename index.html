@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Padaria Moreira</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@300;400;500&family=Parisienne&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+
+    <!-- ==================== TELA DE ABERTURA ==================== -->
+    <div class="loader" id="ld">
+      <div>
+        <div class="script">Moreira</div><i></i><small>padaria e confeitaria artesanal</small>
+      </div>
+    </div>
+
+    <!-- ==================== MENU DO TOPO ==================== -->
+    <header id="hd">
+      <div class="nav">
+        <a class="logo" href="#inicio">Moreira<small>padaria</small>
+        </a>
+        <nav class="links" id="links">
+          <a href="#essencia">A casa</a>
+          <a href="#historia">História</a>
+          <a href="#momentos">Favoritos</a>
+          <a href="#ambiente">O conforto</a>
+          <a href="#vitrine">Vitrine</a>
+          <a href="#encomendas">Encomendas</a>
+          <a href="#visite">Visite</a>
+        </nav>
+        <button class="menu" id="menu" aria-label="Abrir menu">☰</button>
+      </div>
+    </header>
+    <main>
+
+      <!-- ==================== INÍCIO (3 fotos) ==================== -->
+      <section id="inicio" style="background:var(--cream)">
+        <div class="hero">
+          <div>
+            <p class="kicker">Padaria e confeitaria artesanal</p>
+            <h1>O aroma de<br>uma <em>boa história.</em></h1>
+            <p>Pães que saem quentes, doces feitos com calma e uma casa pensada para você ficar um pouco mais.</p>
+            <a class="btn" href="#vitrine">Ver a vitrine</a>
+          </div>
+          <div class="stage" id="stage">
+            <div class="main arch">
+
+              <!-- FOTO: destaque-croissant.jpg -->
+              <img src="img/pao1.jpg" alt="Pain au chocolat e croissant sobre papel">
+            </div>
+            <div class="pol p1" data-k="14">
+
+              <!-- FOTO: tortas-vitrine.jpg -->
+              <img src="img/vitrine2.jpg" alt="Vitrine de tortas e doces com frutas vermelhas">
+            </div>
+            <div class="pol p2" data-k="-10">
+
+              <!-- FOTO: sonhos-roscas.jpg -->
+              <img src="img/massa.jpg" alt="Mãos segurando uma bola de massa">
+            </div>
+            <div class="seal">feito com<br>carinho</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== FAIXA DE FRASES ==================== -->
+      <div class="marq" aria-hidden="true">
+        <div><span>Pão quente na hora</span><span>Um café sem pressa</span><span>Doces para celebrar</span><span>Feito à mão, todos os dias</span><span>Pão quente na hora</span><span>Um café sem pressa</span><span>Doces para celebrar</span><span>Feito à mão, todos os dias</span>
+        </div>
+      </div>
+
+      <!-- ==================== O CONFORTO (6 fotos, 6 arquivos; cada um faz a frente e o fundo desfocado) ==================== -->
+      <section class="stay" id="ambiente">
+        <div class="stay-head">
+          <p class="kicker">O conforto</p>
+          <h2>Aqui você não passa. Você fica.</h2>
+          <p style="margin:18px auto 0">Um passeio pela padaria, da porta até o último gole de café.</p>
+        </div>
+        <div class="stay-track">
+          <div class="stick">
+            <div class="sc" style="z-index:1">
+
+              <!-- FOTO: ambiente-1-entrada.jpg -->
+              <img class="bg" src="img/fachada1.jpg" alt="">
+
+              <!-- FOTO: ambiente-1-entrada.jpg -->
+              <img class="fg" src="img/fachada1.jpg" alt="Entrada da padaria com balcão e estante de pães">
+            </div>
+            <div class="sc" style="z-index:2">
+
+              <!-- FOTO: ambiente-2-salao.jpg -->
+              <img class="bg" src="img/fachada2.jpg" alt="">
+
+              <!-- FOTO: ambiente-2-salao.jpg -->
+              <img class="fg" src="img/fachada2.jpg" alt="Salão com mesas junto às janelas">
+            </div>
+            <div class="sc" style="z-index:3">
+
+              <!-- FOTO: ambiente-3-mesas.jpg -->
+              <img class="bg" src="img/fachada5.jpg" alt="">
+
+              <!-- FOTO: ambiente-3-mesas.jpg -->
+              <img class="fg" src="img/fachada5.jpg" alt="Salão com mesa posta e estantes de louças">
+            </div>
+            <div class="sc" style="z-index:4">
+
+              <!-- FOTO: ambiente-4-balcao-doces.jpg -->
+              <img class="bg" src="img/fachada4.jpg" alt="">
+
+              <!-- FOTO: ambiente-4-balcao-doces.jpg -->
+              <img class="fg" src="img/fachada4.jpg" alt="Balcão com vitrine de doces">
+            </div>
+            <div class="sc" style="z-index:5">
+
+              <!-- FOTO: ambiente-5-prateleiras.jpg -->
+              <img class="bg" src="img/fachada3.jpg" alt="">
+
+              <!-- FOTO: ambiente-5-prateleiras.jpg -->
+              <img class="fg" src="img/fachada3.jpg" alt="Parede com cestos de pães">
+            </div>
+            <div class="sc" style="z-index:6">
+
+              <!-- FOTO: ambiente-6-balcao-mesas.jpg -->
+              <img class="bg" src="img/fachada6.jpg" alt="">
+
+              <!-- FOTO: ambiente-6-balcao-mesas.jpg -->
+              <img class="fg" src="img/fachada6.jpg" alt="Balcão iluminado com luz quente">
+            </div>
+            <div class="st-cap">
+              <div class="st-list">
+                <div class="tx">
+                  <h3>Chegue</h3>
+                  <p>A porta já avisa: aqui tem cheiro de pão e vontade de receber.</p>
+                </div>
+                <div class="tx">
+                  <h3>Entre</h3>
+                  <p>Um salão aberto, com boa luz e espaço para respirar.</p>
+                </div>
+                <div class="tx">
+                  <h3>Sente</h3>
+                  <p>Mesas e poltronas para conversar sem olhar o relógio.</p>
+                </div>
+                <div class="tx">
+                  <h3>Escolha</h3>
+                  <p>Um balcão onde você vê tudo de perto, sem pressa.</p>
+                </div>
+                <div class="tx">
+                  <h3>Descubra</h3>
+                  <p>Pães e doces à vista, arrumados com capricho.</p>
+                </div>
+                <div class="tx">
+                  <h3>Fique</h3>
+                  <p>Um canto para a pausa, um bom café e um pedaço de bolo.</p>
+                </div>
+              </div>
+              <div class="st-nav"><b><span id="stn">1</span> / 6</b>
+                <div class="st-dots">
+                  <button aria-label="Chegue">
+                  </button>
+                  <button aria-label="Entre">
+                  </button>
+                  <button aria-label="Sente">
+                  </button>
+                  <button aria-label="Escolha">
+                  </button>
+                  <button aria-label="Descubra">
+                  </button>
+                  <button aria-label="Fique">
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== A CASA (1 foto) ==================== -->
+      <section class="sec" id="essencia">
+        <div class="wrap two">
+          <div class="arch">
+
+            <!-- FOTO: balcao-manha.jpg -->
+            <img src="img/fachada7.jpg" alt="Cliente no balcão da padaria">
+          </div>
+          <div>
+            <p class="kicker">A casa</p>
+            <h2>Uma padaria de sempre, com um olhar novo.</h2>
+            <p style="margin-top:26px">A Moreira é uma casa de família. Hoje, com novidades e o mesmo cuidado de antes, ela abre as portas outra vez para receber a cidade.</p>
+            <p>Aqui o pão tem hora para sair do forno, o doce tem tempo de ficar pronto e o café é servido sem pressa.</p>
+            <div class="script sign">Padaria Moreira</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== HISTÓRIA (1 foto) ==================== -->
+      <section class="sec" id="historia">
+        <div class="wrap two">
+          <div>
+            <p class="kicker">Nossa história</p>
+            <h2>Uma tradição que ganhou novo fôlego.</h2>
+            <p style="margin-top:26px">Antes, a Moreira era uma padaria de passagem: você entrava, comprava e ia embora.</p>
+            <p>Hoje, com o filho dos antigos donos à frente, ela é uma padaria delicada, onde dá para sentar, ficar à vontade e se sentir bem. A casa mudou de jeito, mas continua com o cuidado de sempre.</p>
+          </div>
+          <div class="arch inv">
+
+            <!-- FOTO DA HISTÓRIA: vetrine.jpg (troque pelo nome da foto da sua padaria) -->
+            <img src="img/nossa historia.jpeg" alt="Vitrine da padaria">
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== FAVORITOS (3 fotos) ==================== -->
+      <section class="sec mom" id="momentos">
+        <div class="wrap">
+          <div class="mom-head">
+            <p class="kicker">Os queridinhos da casa</p>
+            <h2>Favoritos da Moreira</h2>
+            <p>Passe o mouse ou toque para descobrir cada um.</p>
+          </div>
+          <div class="fav">
+            <article class="fc">
+              <div class="arch">
+
+                <!-- FOTO: paes-folhados.jpg -->
+                <img src="img/pao.jpg" alt="Folhados de chocolate recém-assados">
+                <div class="ft"><small>Todos os dias</small>
+                  <h3>Pão quentinho</h3>
+                  <p>O cheirinho que avisa que a fornada acabou de sair.</p>
+                </div>
+              </div>
+            </article>
+            <article class="fc">
+              <div class="arch">
+
+                <!-- FOTO: bolo1.jpg -->
+                <img src="img/bolo1.jpg" alt="Bolo de chocolate com biscoitos">
+                <div class="ft"><small>Para o café</small>
+                  <h3>Bolos da casa</h3>
+                  <p>Macios, bem recheados e feitos para acompanhar a sua pausa.</p>
+                </div>
+              </div>
+            </article>
+            <article class="fc">
+              <div class="arch">
+
+                <!-- FOTO: bolo-chocolate.jpg -->
+                <img src="img/bolo.jpg" alt="Bolo rosa com cerejas douradas">
+                <div class="ft"><small>Sob encomenda</small>
+                  <h3>Bolos de festa</h3>
+                  <p>Do seu jeito, para o aniversário ser lembrado também pelo bolo.</p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== VITRINE (fotos na pasta img; a lista está no script.js) ==================== -->
+      <section class="sec" id="vitrine">
+        <div class="wrap">
+          <div class="vit-head">
+            <div>
+              <p class="kicker">A vitrine</p>
+              <h2>Tudo à vista,<br>tudo de perto.</h2>
+            </div>
+            <div class="chips" id="filters">
+            </div>
+          </div>
+          <div class="grid" id="grid">
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== O OFÍCIO (3 fotos) ==================== -->
+      <section class="sec dark" id="oficio">
+        <div class="wrap">
+          <p class="kicker">O ofício</p>
+          <h2>Antes de chegar à vitrine</h2>
+          <p style="margin-top:20px">Cada peça começa com as mãos, a farinha e o tempo certo.</p>
+          <div class="steps">
+            <div class="step">
+              <div class="arch">
+
+                <!-- FOTO: massa-mao.jpg -->
+                <img src="img/massa1.jpg" alt="Mãos amassando a massa">
+              </div><b>1</b>
+              <h3>Massa feita à mão</h3>
+              <p>Sem atalhos: a massa é trabalhada com paciência, até ficar no ponto.</p>
+            </div>
+            <div class="step">
+              <div class="arch">
+
+                <!-- FOTO: farinha-peneirada.jpg -->
+                <img src="img/massa4.jpg" alt="Mãos espalhando farinha sobre a bancada">
+              </div><b>2</b>
+              <h3>Farinha peneirada</h3>
+              <p>Ingredientes escolhidos e preparados com cuidado, antes de ir ao forno.</p>
+            </div>
+            <div class="step">
+              <div class="arch">
+
+                <!-- FOTO: cacau-bolo.jpg -->
+                <img src="img/massa2.jpg" alt="Cacau sendo polvilhado sobre um bolo">
+              </div><b>3</b>
+              <h3>O toque final</h3>
+              <p>Um polvilho, uma cobertura, um detalhe. É o que faz a diferença na primeira mordida.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== ENCOMENDAS (2 fotos) ==================== -->
+      <section class="sec" id="encomendas">
+        <div class="wrap cel">
+          <div class="pair">
+            <div class="arch">
+
+              <!-- FOTO: bolo-chocolate.jpg -->
+              <img src="img/bolo1.jpg" alt="Bolo de chocolate com biscoitos">
+            </div>
+            <div class="arch inv">
+
+              <!-- FOTO: bolo-festa.jpg -->
+              <img src="img/bolo.jpg" alt="Bolo rosa com cerejas douradas">
+            </div>
+          </div>
+          <div>
+            <p class="kicker">Encomendas</p>
+            <h2>Seu dia especial merece um bolo à altura.</h2>
+            <p style="margin-top:24px">Aniversários, encontros em família, presentes. Conte para a gente o que você está celebrando e montamos a encomenda com você.</p>
+            <button class="btn" data-wa="Olá! Quero fazer uma encomenda na Padaria Moreira.">Falar sobre uma encomenda</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== VISITE (1 foto) ==================== -->
+      <section class="sec visit" id="visite">
+        <div class="wrap two">
+          <div>
+            <p class="kicker">Visite</p>
+            <h2>Tem sempre um bom motivo para voltar.</h2>
+            <div class="rows" id="rows">
+            </div>
+            <button class="btn" data-wa="Olá! Gostaria de saber mais sobre a Padaria Moreira.">Chamar no WhatsApp</button>
+          </div>
+          <div class="arch inv">
+
+            <!-- FOTO: tortas-vitrine.jpg -->
+            <img src="img/vetrine.jpg" alt="Vitrine cheia de doces">
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ==================== RODAPÉ ==================== -->
+    <footer>
+      <div class="logo">Moreira</div>
+      <p>Padaria e confeitaria artesanal · © <span id="yr"></span> Padaria Moreira</p>
+    </footer>
+
+    <!-- ==================== FOTO AMPLIADA (não precisa mexer) ==================== -->
+    <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Foto ampliada">
+      <button class="x" aria-label="Fechar">×</button>
+      <button class="pv" aria-label="Anterior">‹</button>
+      <img alt="">
+      <button class="nx" aria-label="Próxima">›</button>
+      <p></p>
+    </div>
+    <script src="script.js">
+    </script>
+  </body>
+</html>

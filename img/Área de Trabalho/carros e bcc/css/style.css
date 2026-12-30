@@ -1,0 +1,32 @@
+body {
+    font-family: arial;
+    background: #fff;
+    color: #111;
+
+}
+
+span {
+    color: #b38f00;
+}
+
+button {
+    background-color: #b38f00;
+    color: #000;
+    border-radius: 4px;
+}
+
+h1 {
+    text-align: center;
+}
+
+div {
+    background-color: #111;
+    color: #fff;
+     padding: 20px;
+     margin-bottom: 20px;
+     border-radius: 4px;
+}
+
+.modelo{
+    color: #bbb;
+}
